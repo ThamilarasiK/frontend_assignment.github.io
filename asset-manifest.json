@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/frontend_assignment.github.io/static/css/main.6bc1ec24.css",
+    "main.js": "/frontend_assignment.github.io/static/js/main.da9398fd.js",
+    "index.html": "/frontend_assignment.github.io/index.html",
+    "main.6bc1ec24.css.map": "/frontend_assignment.github.io/static/css/main.6bc1ec24.css.map",
+    "main.da9398fd.js.map": "/frontend_assignment.github.io/static/js/main.da9398fd.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6bc1ec24.css",
+    "static/js/main.da9398fd.js"
+  ]
+}
