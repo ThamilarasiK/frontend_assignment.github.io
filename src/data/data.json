@@ -1,0 +1,22 @@
+{
+  "India": {
+    "Tamil Nadu": {
+      "Chennai": 8900000,
+      "Coimbatore": 3400000
+    },
+    "Karnataka": {
+      "Bangalore": 12000000,
+      "Mysore": 920000
+    }
+  },
+  "USA": {
+    "California": {
+      "Los Angeles": 4000000,
+      "San Francisco": 870000
+    },
+    "Texas": {
+      "Houston": 2300000,
+      "Dallas": 1300000
+    }
+  }
+}
